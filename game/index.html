@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Rescue — Fjord MedEvac</title>
+<style>
+  html,body{margin:0;height:100%;background:#07111f;overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+  #wrap{position:fixed;inset:0}
+  canvas{display:block;width:100%;height:100%;cursor:crosshair}
+  #hint{position:fixed;left:14px;bottom:142px;color:#cfe8ff;font:12px/1.5 system-ui,sans-serif;
+    text-shadow:0 1px 4px #000;pointer-events:none;opacity:.85}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<div id="hint">Arrows / WASD fly &nbsp;·&nbsp; Shift / Ctrl throttle &nbsp;·&nbsp; Space drop &nbsp;·&nbsp; Mouse steer &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
